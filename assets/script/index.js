@@ -205,8 +205,25 @@ const projectsDetailsData = {
         tags: ["React (Vite)", "Express.js", "PostgreSQL", "Redis", "Passwordless OTP", "Winston Telemetry"],
         architecture: "• High-throughput Express backend with PostgreSQL relational schema for student records.\n• Passwordless OTP verification preventing unauthorized requests and reducing friction.\n• Redis caching layer for active sessions and dynamic administrative dashboard queries.\n• Structured Winston logging telemetry with automated cron-based document cleanup.\n• Live in production at bonafideapp.tceapps.in.",
         link: "https://bonafideapp.tceapps.in",
-        linkText: "Open Production App (bonafideapp.tceapps.in)",
-        github: "https://github.com/Sooriya04/TCE-Bonafide-Application"
+        linkText: "Open Production App (bonafideapp.tceapps.in)"
+    },
+    slimstack: {
+        title: "slimstack",
+        category: "AI & Systems (In Development)",
+        description: "The unbloated AI stack. Minimal, zero-bloat inference and agent orchestration primitives for Python—composable runnables, OpenAI-compatible model clients, schema-typed tools, and built-in document loaders without heavy framework abstractions.",
+        tags: ["Python", "AI Agents", "Asyncio", "Pydantic", "httpx", "OpenAI-Compatible"],
+        architecture: "• Minimal dependency footprint (httpx, pydantic, pypdf) with zero vendor SDK bloat or mandatory telemetry.\n• Flat public API exporting Agent, Model, Tool, tool, TextLoader, MarkdownLoader, and PDFLoader directly from slimstack.\n• First-class sync, async, and streaming deltas with autonomous multi-turn tool loops.\n• OpenAI-compatible by default for local servers (Ollama, llama.cpp, vLLM) and hosted endpoints.",
+        link: "https://github.com/Sooriya04/slimstack",
+        linkText: "View GitHub Repository"
+    },
+    'antigravity-sdk': {
+        title: "Antigravity SDK",
+        category: "AI SDK & OpenAI Bridge (In Development)",
+        description: "A lightweight Python SDK and drop-in OpenAI-compatible bridge server wrapping the Antigravity (agy) CLI in headless mode. Brings real-time token streaming, tool execution interception, and stateful multi-turn sessions to any Python application or OpenAI client.",
+        tags: ["Python", "OpenAI Bridge", "SSE Streaming", "CLI Wrapper", "Asyncio", "Agents"],
+        architecture: "• Native sync (Antigravity) and async (AsyncAntigravity) Python clients.\n• Real-time SSE & generator token streaming parsed directly from agy's NDJSON output.\n• Live agent tool interception for inspecting run_command, view_file, and other tool events.\n• Stateful multi-turn Conversation tracking with automatic UUID mapping and token accounting.\n• Drop-in agy-bridge server exposing /v1/chat/completions and /v1/models.",
+        link: "https://github.com/Sooriya04/antigravity-sdk",
+        linkText: "View GitHub Repository"
     }
 };
 
