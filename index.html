@@ -135,7 +135,7 @@
                         <!-- Highlights Quick Stats -->
                         <div class="hero-stats-row">
                             <div class="stat-pill">
-                                <span class="stat-val">7+</span>
+                                <span class="stat-val" id="majorProjectsCount">9</span>
                                 <span class="stat-lbl">Major Projects</span>
                             </div>
                             <div class="stat-pill">
@@ -213,7 +213,7 @@
                     </button>
                     <button class="filter-btn" data-filter="ai">
                         <span>AI & Agentic RAG</span>
-                        <span class="filter-count">5</span>
+                        <span class="filter-count">6</span>
                     </button>
                     <button class="filter-btn" data-filter="systems">
                         <span>Systems & Tools</span>
@@ -221,7 +221,7 @@
                     </button>
                     <button class="filter-btn" data-filter="fullstack">
                         <span>Full-Stack Web</span>
-                        <span class="filter-count">1</span>
+                        <span class="filter-count">3</span>
                     </button>
                 </div>
 
@@ -305,7 +305,7 @@
                         </div>
                     </article>
 
-                    <!-- slimstack -->
+                    <!-- SlimStack -->
                     <article class="project-card" data-project-id="slimstack" data-category="ai systems" onclick="openProjectDetails('slimstack')">
                         <div class="project-gradient"></div>
                         <div class="project-card-header">
@@ -313,23 +313,24 @@
                                 <i class="fas fa-layer-group"></i> AI & Systems
                             </span>
                             <span class="project-status-badge status-dev">
-                                <span class="status-dot"></span> In Development
+                                <span class="status-dot"></span> v0.1.0 Alpha
                             </span>
                         </div>
-                        <h3 class="project-title">slimstack</h3>
+                        <h3 class="project-title">SlimStack</h3>
                         <p class="project-description">
-                            The unbloated AI stack. Minimal, zero-bloat inference and agent orchestration primitives for Python—composable runnables, OpenAI-compatible model clients, schema-typed tools, and built-in document loaders without framework bloat.
+                            The unbloated AI stack. A minimal, strictly typed, async-first Python library for LLM inference, autonomous agents, structured outputs, RAG, and durable execution—with only <code>httpx</code>, <code>pydantic</code>, and <code>uuid6</code> in core.
                         </p>
                         <div class="project-highlight-box">
                             <i class="fas fa-bolt"></i>
-                            <span>Minimal footprint (httpx, pydantic, pypdf) with first-class async streaming and autonomous multi-turn tool loops.</span>
+                            <span>13 installed packages (vs 39 for LangChain), 59.6 ms lazy PEP 562 imports, HITL tool approvals, and SQLite/JSONL checkpoint resume.</span>
                         </div>
                         <div class="project-tags">
                             <span class="project-tag">Python</span>
                             <span class="project-tag">AI Agents</span>
+                            <span class="project-tag">HITL</span>
+                            <span class="project-tag">Checkpointing</span>
+                            <span class="project-tag">RAG</span>
                             <span class="project-tag">Asyncio</span>
-                            <span class="project-tag">Pydantic</span>
-                            <span class="project-tag">OpenAI-Compatible</span>
                         </div>
                         <div class="project-card-footer">
                             <span class="project-details-btn">

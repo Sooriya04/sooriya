@@ -39,6 +39,18 @@ function initMasonry() {
 const filterButtons = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.projects-masonry .project-card');
 
+// Sync hero project stat and category filter counts from DOM so they never drift
+const majorProjectsCount = document.getElementById('majorProjectsCount');
+if (majorProjectsCount) majorProjectsCount.textContent = projectCards.length;
+filterButtons.forEach(btn => {
+    const countEl = btn.querySelector('.filter-count');
+    if (!countEl) return;
+    const filter = btn.getAttribute('data-filter');
+    countEl.textContent = filter === 'all'
+        ? projectCards.length
+        : [...projectCards].filter(c => (c.getAttribute('data-category') || '').split(' ').includes(filter)).length;
+});
+
 filterButtons.forEach(button => {
     button.addEventListener('click', () => {
         filterButtons.forEach(btn => btn.classList.remove('active'));
@@ -208,11 +220,11 @@ const projectsDetailsData = {
         linkText: "Open Production App (bonafideapp.tceapps.in)"
     },
     slimstack: {
-        title: "slimstack",
-        category: "AI & Systems (In Development)",
-        description: "The unbloated AI stack. Minimal, zero-bloat inference and agent orchestration primitives for Python—composable runnables, OpenAI-compatible model clients, schema-typed tools, and built-in document loaders without heavy framework abstractions.",
-        tags: ["Python", "AI Agents", "Asyncio", "Pydantic", "httpx", "OpenAI-Compatible"],
-        architecture: "• Minimal dependency footprint (httpx, pydantic, pypdf) with zero vendor SDK bloat or mandatory telemetry.\n• Flat public API exporting Agent, Model, Tool, tool, TextLoader, MarkdownLoader, and PDFLoader directly from slimstack.\n• First-class sync, async, and streaming deltas with autonomous multi-turn tool loops.\n• OpenAI-compatible by default for local servers (Ollama, llama.cpp, vLLM) and hosted endpoints.",
+        title: "SlimStack",
+        category: "AI & Systems (v0.1.0 Alpha)",
+        description: "The unbloated AI stack. A minimal, strictly typed, async-first Python library for LLM inference, autonomous agents, structured outputs, RAG, and durable execution—with only httpx, pydantic, and uuid6 in core.",
+        tags: ["Python", "AI Agents", "HITL", "Checkpointing", "RAG", "Structured Output", "Asyncio", "Pydantic"],
+        architecture: "• Tiny core footprint: 13 total installed packages (httpx, pydantic, uuid6 + transitive) vs 39 for LangChain; lazy PEP 562 imports at 59.6 ms median.\n• OpenAI-compatible Model client with sync, async, SSE streaming, and configurable RetryPolicy (exponential backoff, jitter, Retry-After).\n• Async-first Agent loop with @tool schema reflection, bounded concurrent tool execution, worker-thread offloading, and execution budgets.\n• Human-in-the-Loop (HITL) ApprovalPolicy for pausing/resuming tool calls (approve, reject, edit, cancel).\n• Durable checkpointing & process-restart resume across InMemory, JSONL, and SQLite stores with retention policies.\n• Built-in parsers with bounded correction, memory modules, RAG loaders/chunkers/embeddings, and optional extras (pdf, chroma, faiss, qdrant).\n• Zero-I/O typed lifecycle event observability via CallbackHandler and contextvars.",
         link: "https://github.com/Sooriya04/slimstack",
         linkText: "View GitHub Repository"
     },
